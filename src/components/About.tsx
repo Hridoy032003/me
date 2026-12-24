@@ -1,5 +1,5 @@
 import { profile, skills, stats } from "@/data/portfolio";
-import { Code2, Database, FlaskConical, MonitorSmartphone, Rocket, Server, Wrench } from "lucide-react";
+import { Code2, Database, FlaskConical, Megaphone, MonitorSmartphone, Rocket, Server, Wrench } from "lucide-react";
 import { Reveal } from "./Reveal";
 import { SectionHeading } from "./SectionHeading";
 
@@ -37,22 +37,22 @@ export function About() {
 }
 
 // Same order as the groups in the data file
-const skillIcons = [Code2, MonitorSmartphone, Server, Database, FlaskConical, Rocket, Wrench];
+const skillIcons = [Code2, MonitorSmartphone, Server, Database, FlaskConical, Rocket, Megaphone, Wrench];
 
 export function Skills() {
   return (
     <section id="skills" className="mx-auto max-w-7xl scroll-mt-20 px-4 pb-24 sm:px-6 sm:pb-32">
       <SectionHeading eyebrow="Skills" title="My" accent="toolkit">
-        The languages, frameworks and tools I use to build, test and ship.
+        The languages, frameworks and tools I use to build, test, ship and promote.
       </SectionHeading>
 
       <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {skills.map((s, i) => {
           const Icon = skillIcons[i % skillIcons.length];
-          // The last card stretches across the row so the grid has no gap
+          // The last card fills the rest of its row so the grid has no gap
           const last = i === skills.length - 1;
           return (
-            <Reveal key={s.group} delay={(i % 3) * 0.06} className={last ? "sm:col-span-2 lg:col-span-3" : ""}>
+            <Reveal key={s.group} delay={(i % 3) * 0.06} className={last ? "lg:col-span-2" : ""}>
               <article className="group h-full rounded-3xl border border-line bg-white/50 p-6 transition duration-300 hover:border-foreground/30 hover:bg-white/80 sm:p-7">
                 <div className="flex items-center gap-3">
                   <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-ink text-background transition group-hover:bg-accent">

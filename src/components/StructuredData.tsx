@@ -1,4 +1,4 @@
-import { education, experience, profile, projects, siteUrl, skills } from "@/data/portfolio";
+import { education, experience, profile, projects, services, siteUrl, skills } from "@/data/portfolio";
 
 // schema.org JSON-LD so search engines can tie the name "Hridoy" to this site
 export function StructuredData() {
@@ -34,6 +34,10 @@ export function StructuredData() {
           .map((job) => ({ "@type": "Organization", name: job.company })),
         alumniOf: { "@type": "CollegeOrUniversity", name: education[0].school },
         knowsAbout: skills.flatMap((s) => s.items),
+        makesOffer: services.map((s) => ({
+          "@type": "Offer",
+          itemOffered: { "@type": "Service", name: s.title, description: s.text },
+        })),
         sameAs: Object.values(profile.socials),
       },
       ...projects

@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     default: `${profile.name} | ${profile.role} in ${profile.location}`,
     template: `%s | ${profile.name}`,
   },
-  description: `Hridoy (${profile.name}) is a full-stack developer in ${profile.location} building fast web apps and SaaS products with React, Next.js and Node.js.`,
+  description: `Hridoy (${profile.name}) is a full-stack developer in ${profile.location} building fast web apps and SaaS products with React, Next.js and Node.js, plus SEO and Meta ads.`,
   applicationName: profile.name,
   authors: [{ name: profile.name, url: siteUrl }],
   creator: profile.name,

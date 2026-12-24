@@ -4,7 +4,7 @@ import { useState, type FormEvent } from "react";
 import { ArrowUpRight, Check } from "lucide-react";
 import { profile } from "@/data/portfolio";
 
-const types = ["Website", "Web app", "Redesign", "Something else"];
+const types = ["Website", "Web app", "Redesign", "SEO or ads", "Something else"];
 
 const field =
   "mt-2 w-full rounded-xl border border-line bg-white/50 px-4 py-3 text-base outline-none transition placeholder:text-muted/60 focus:border-foreground focus:bg-white";

@@ -1,7 +1,8 @@
 // Single source of truth for the site. Edit this file to change content.
 
 // Production domain, used for canonical URLs, sitemap and structured data
-export const siteUrl = "https://hridoy.biz";
+// (hridoy.biz redirects to www, so these must use www)
+export const siteUrl = "https://www.hridoy.biz";
 
 export const profile = {
   name: "Hridoy Sarkar",
@@ -88,6 +89,8 @@ export const services = [
   { title: "Backend & APIs", text: "Scalable REST APIs, third-party integrations and payments built to grow with your product.", tags: ["REST", "GraphQL", "tRPC"] },
   { title: "SaaS & admin platforms", text: "Multi-tenant platforms, CMS and admin panels with role-based access control.", tags: ["Multi-tenant", "Role-based access", "CMS"] },
   { title: "Performance optimisation", text: "Faster rendering, cleaner code and fewer bugs in products that are already live.", tags: ["Rendering", "API response times", "Debugging", "Testing"] },
+  { title: "SEO", text: "Technical SEO, page structure and content fixes that help people find your site on Google.", tags: ["Technical SEO", "On-page SEO", "Structured data"] },
+  { title: "Meta ads & digital marketing", text: "Facebook and Instagram ad campaigns, with landing pages and tracking that show which ads bring leads.", tags: ["Facebook ads", "Instagram ads", "Landing pages", "Lead tracking"] },
 ];
 
 export const skills = [
@@ -97,6 +100,7 @@ export const skills = [
   { group: "Databases", items: ["PostgreSQL", "MongoDB", "MySQL", "Redis"] },
   { group: "Testing", items: ["Playwright", "Integration Testing", "End-to-End Testing"] },
   { group: "DevOps", items: ["Docker", "GitHub Actions", "CI/CD", "Linux", "Vercel"] },
+  { group: "Marketing", items: ["Meta Ads", "SEO", "Landing Pages", "Conversion Tracking"] },
   { group: "Tools", items: ["Git", "GitHub", "Postman", "Sentry", "Firebase Analytics", "Supabase"] },
 ];
 

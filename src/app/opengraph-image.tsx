@@ -21,14 +21,14 @@ export default function OpengraphImage() {
           color: "#ffffff",
         }}
       >
-        <div style={{ display: "flex", fontSize: 32, color: "#ff5b2e" }}>{new URL(siteUrl).host}</div>
+        <div style={{ display: "flex", fontSize: 32, color: "#ff5b2e" }}>{new URL(siteUrl).host.replace("www.", "")}</div>
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ display: "flex", fontSize: 108 }}>{profile.name}</div>
           <div style={{ display: "flex", marginTop: 16, fontSize: 44, color: "#bbbbbb" }}>
             {profile.role} · {profile.location}
           </div>
         </div>
-        <div style={{ display: "flex", fontSize: 30 }}>React · Next.js · Node.js</div>
+        <div style={{ display: "flex", fontSize: 30 }}>React · Next.js · Node.js · SEO · Meta ads</div>
       </div>
     ),
     size,

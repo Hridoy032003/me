@@ -1,9 +1,9 @@
-import { Gauge, Layers, LayoutDashboard, Server } from "lucide-react";
+import { Gauge, Layers, LayoutDashboard, Megaphone, Search, Server } from "lucide-react";
 import { services } from "@/data/portfolio";
 import { Reveal } from "./Reveal";
 import { SectionHeading } from "./SectionHeading";
 
-const icons = [Layers, Server, LayoutDashboard, Gauge];
+const icons = [Layers, Server, LayoutDashboard, Gauge, Search, Megaphone];
 
 // Bento layout: wide and narrow cards alternate, the first one is dark
 const spans = ["lg:col-span-3", "lg:col-span-2", "lg:col-span-2", "lg:col-span-3"];
@@ -12,7 +12,7 @@ export function Services() {
   return (
     <section id="services" className="mx-auto max-w-7xl scroll-mt-20 px-4 pb-24 sm:px-6 sm:pb-32">
       <SectionHeading eyebrow="Services" title="What I" accent="do">
-        From the first database table to the last pixel, and keeping it fast once it is live.
+        From the first database table to the last pixel, and keeping it fast once it is live. Then helping customers find it.
       </SectionHeading>
 
       <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">

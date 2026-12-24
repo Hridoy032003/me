@@ -5,8 +5,8 @@ import { ResumeButton } from "@/components/ResumeButton";
 import { profile } from "@/data/portfolio";
 
 export const metadata: Metadata = {
-  title: "Contact",
-  description: `Get in touch with ${profile.name} about your next website or web app.`,
+  title: "Contact for web development, SEO and Meta ads",
+  description: `Get in touch with ${profile.name} about your website, web app, SEO or Meta ads. Replies within 24 hours.`,
   alternates: { canonical: "/contact" },
 };
 

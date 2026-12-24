@@ -50,6 +50,7 @@ export const metadata: Metadata = {
     follow: true,
     googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   },
+  verification: { google: "mIOVVdYJX92MQBmNqIE6O7kNkvztl9XIxzQNQmN14xk" },
   openGraph: { type: "website", siteName: profile.name, locale: "en_IN" },
   twitter: { card: "summary_large_image" },
 };

@@ -25,7 +25,7 @@ export default function StartPage() {
         </p>
         <ul className="mt-10 divide-y divide-line border-y border-line">
           {services.map((s) => (
-            <li key={s.title} className="flex items-center gap-3 py-3 font-medium">
+            <li key={s.title} className="flex items-center gap-3 py-4 font-medium">
               <Check className="h-4 w-4 shrink-0 text-accent" /> {s.title}
             </li>
           ))}

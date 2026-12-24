@@ -1,10 +1,11 @@
 "use client";
 
 import { useRef, useState, type FocusEvent, type FormEvent } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
-import posthog from "posthog-js";
 import { sendLead } from "@/app/start/actions";
 import { profile } from "@/data/portfolio";
+import { track } from "@/lib/analytics";
 
 const interests = ["Website", "Web app", "SEO", "Meta ads", "Other"];
 
@@ -20,7 +21,7 @@ export function LeadForm() {
   const onEmailBlur = (e: FocusEvent<HTMLInputElement>) => {
     if (emailTracked.current || !e.target.value || !e.target.validity.valid) return;
     emailTracked.current = true;
-    posthog.capture("lead_email_entered");
+    track("lead_email_entered");
   };
 
   const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
@@ -31,11 +32,11 @@ export function LeadForm() {
 
     const sent = await sendLead(data).catch(() => false);
     if (!sent) {
-      posthog.capture("lead_submit_failed");
+      track("lead_submit_failed");
       setStatus("error");
       return;
     }
-    posthog.capture("lead_submitted");
+    track("lead_submitted");
     router.push("/start/thank-you");
   };
 
@@ -81,6 +82,9 @@ export function LeadForm() {
       >
         {status === "sending" ? "Sending..." : "Send message"}
       </button>
+      <p className="text-center text-sm text-muted">
+        I only use your details to reply. <Link href="/privacy" className="underline">Privacy policy</Link>
+      </p>
       {status === "error" && (
         <p role="alert" className="text-sm">
           Your message could not be sent. Please email me at{" "}

@@ -7,6 +7,7 @@ const links = [
   { href: "/#about", label: "About" },
   { href: "/#experience", label: "Experience" },
   { href: "/contact", label: "Contact" },
+  { href: "/privacy", label: "Privacy" },
 ];
 
 const socials = [
